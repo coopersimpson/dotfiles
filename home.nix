@@ -91,6 +91,7 @@
     neovim
     vim
     gnupg
+    yubikey-manager
     go
     kotlin
     pipx
