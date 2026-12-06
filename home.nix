@@ -96,6 +96,7 @@
     kotlin
     pipx
     uv
+    python313
     ghidra
     jadx
   ];
