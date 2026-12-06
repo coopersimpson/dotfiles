@@ -95,6 +95,7 @@
     go
     kotlin
     pipx
+    uv
     ghidra
     jadx
   ];
